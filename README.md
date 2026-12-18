@@ -2,10 +2,10 @@
 
 <img src="assets/banner.svg" alt="Victoria Rivas Patrese - Computer Engineering student, Backend, Full Stack, Frontend and UX/UI" width="100%"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8b7bf7?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victoriarivaspatrese/)
-![Status](https://img.shields.io/badge/Open_to-2027_internship-0d9488?style=for-the-badge)
-![Austral](https://img.shields.io/badge/Universidad-Austral-5bb8e8?style=for-the-badge)
-![English](https://img.shields.io/badge/English-C2-f2a65a?style=for-the-badge)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/victoriarivaspatrese/)
+![Status](https://img.shields.io/badge/Open_to-2027_internship-0d9488?style=for-the-badge&labelColor=0d9488)
+![Austral](https://img.shields.io/badge/Universidad-Austral-5bb8e8?style=for-the-badge&labelColor=5bb8e8)
+![English](https://img.shields.io/badge/English-C2-f2a65a?style=for-the-badge&labelColor=f2a65a)
 
 </div>
 
